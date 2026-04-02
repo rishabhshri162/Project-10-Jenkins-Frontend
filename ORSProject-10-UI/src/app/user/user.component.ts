@@ -44,14 +44,12 @@ export class UserComponent extends BaseCtl {
   onUpload() {
     this.submit((id: any) => {
       if (id) {
-        this.myFile(); 
+        this.myFile();
       }
     });
   }
   // 📤 IMAGE UPLOAD METHOD
   myFile() {
-    console.log(this.form.data.id + ' after submit');
-
     if (!this.fileToUpload) {
       console.log('No file selected');
       return;
@@ -74,5 +72,4 @@ export class UserComponent extends BaseCtl {
         },
       );
   }
-
 }

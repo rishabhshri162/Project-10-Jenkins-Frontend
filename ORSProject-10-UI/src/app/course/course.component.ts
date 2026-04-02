@@ -13,8 +13,6 @@ export class CourseComponent extends BaseCtl {
     super(locator.endpoints.COURSE, locator, route);
     
 
-
-    
   }
 
 }

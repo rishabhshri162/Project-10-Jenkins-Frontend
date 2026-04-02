@@ -42,6 +42,12 @@ import { ChangepasswordComponent } from './user/changepassword.component';
 import { MyprofileComponent } from './user/myprofile.component';
 import { MarksheetmeritlistComponent } from './marksheet/marksheetmeritlist.component';
 import { GetmarksheetComponent } from './marksheet/getmarksheet.component';
+import { TransportComponent } from './transport/transport.component';
+import { TransportListComponent } from './transport/transport-list.component';
+import { LabtestComponent } from './labtest/labtest.component';
+import { LabtestListComponent } from './labtest/labtest-list.component';
+import { RechargeComponent } from './recharge/recharge.component';
+import { RechargeListComponent } from './recharge/recharge-list.component';
 
 export function HttpLoaderFactory(http: HttpClient) {
   return new TranslateHttpLoader(http, './assets/i18n/', '.json');
@@ -78,6 +84,12 @@ export function HttpLoaderFactory(http: HttpClient) {
     MyprofileComponent,
     MarksheetmeritlistComponent,
     GetmarksheetComponent,
+    TransportComponent,
+    TransportListComponent,
+    LabtestComponent,
+    LabtestListComponent,
+    RechargeComponent,
+    RechargeListComponent,
   ],
   imports: [
     BrowserModule,

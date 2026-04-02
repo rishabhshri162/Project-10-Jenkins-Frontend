@@ -26,6 +26,12 @@ import { ChangepasswordComponent } from './user/changepassword.component';
 import { MyprofileComponent } from './user/myprofile.component';
 import { MarksheetmeritlistComponent } from './marksheet/marksheetmeritlist.component';
 import { GetmarksheetComponent } from './marksheet/getmarksheet.component';
+import { TransportComponent } from './transport/transport.component';
+import { TransportListComponent } from './transport/transport-list.component';
+import { LabtestComponent } from './labtest/labtest.component';
+import { LabtestListComponent } from './labtest/labtest-list.component';
+import { RechargeComponent } from './recharge/recharge.component';
+import { RechargeListComponent } from './recharge/recharge-list.component';
 
 const routes: Routes = [
   {
@@ -40,7 +46,6 @@ const routes: Routes = [
   {
     path: 'changepassword',
     component: ChangepasswordComponent,
-
   },
   {
     path: 'forgotpassword',
@@ -75,13 +80,13 @@ const routes: Routes = [
     path: 'userlist',
     component: UserListComponent,
   },
-    {
+  {
     path: 'myprofile',
-    component: MyprofileComponent
+    component: MyprofileComponent,
   },
   {
     path: 'myprofile/:id',
-    component: MyprofileComponent
+    component: MyprofileComponent,
   },
   {
     path: 'college',
@@ -174,16 +179,53 @@ const routes: Routes = [
   },
   {
     path: 'marksheetmeritlist',
-    component: MarksheetmeritlistComponent
+    component: MarksheetmeritlistComponent,
   },
   {
     path: 'getmarksheet',
-    component: GetmarksheetComponent
-  }
+    component: GetmarksheetComponent,
+  },
+  {
+    path: 'transport',
+    component: TransportComponent,
+  },
+  {
+    path: 'transportlist',
+    component: TransportListComponent,
+  },
+  {
+    path: 'transport/:id',
+    component: TransportComponent,
+  },
+  {
+    path: 'labtest',
+    component: LabtestComponent,
+  },
+  {
+    path: 'labtestlist',
+    component: LabtestListComponent,
+  },
+  {
+    path: 'labtest/:id',
+    component: LabtestComponent,
+  },
+
+  {
+    path: 'recharge',
+    component: RechargeComponent,
+  },
+  {
+    path: 'rechargelist',
+    component: RechargeListComponent,
+  },
+  {
+    path: 'recharge/:id',
+    component: RechargeComponent,
+  },
 ];
 
 @NgModule({
-    imports: [RouterModule.forRoot(routes, { useHash: true })],
-    exports: [RouterModule]
+  imports: [RouterModule.forRoot(routes, { useHash: true })],
+  exports: [RouterModule],
 })
 export class AppRoutingModule {}
