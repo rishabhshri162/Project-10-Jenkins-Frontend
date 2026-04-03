@@ -10,7 +10,8 @@ import { BaseListCtl } from '../base-list.component';
 })
 export class RechargeListComponent extends BaseListCtl {
   constructor(
-    public locator: ServiceLocatorService, route: ActivatedRoute,
+    public locator: ServiceLocatorService,
+    route: ActivatedRoute,
   ) {
     super(locator.endpoints.Recharge, locator, route);
   }

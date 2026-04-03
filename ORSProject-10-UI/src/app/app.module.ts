@@ -48,6 +48,8 @@ import { LabtestComponent } from './labtest/labtest.component';
 import { LabtestListComponent } from './labtest/labtest-list.component';
 import { RechargeComponent } from './recharge/recharge.component';
 import { RechargeListComponent } from './recharge/recharge-list.component';
+import { FeedbackComponent } from './feedback/feedback.component';
+import { FeedbackListComponent } from './feedback/feedback-list.component';
 
 export function HttpLoaderFactory(http: HttpClient) {
   return new TranslateHttpLoader(http, './assets/i18n/', '.json');
@@ -90,6 +92,8 @@ export function HttpLoaderFactory(http: HttpClient) {
     LabtestListComponent,
     RechargeComponent,
     RechargeListComponent,
+    FeedbackComponent,
+    FeedbackListComponent,
   ],
   imports: [
     BrowserModule,

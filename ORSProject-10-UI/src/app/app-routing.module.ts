@@ -32,6 +32,8 @@ import { LabtestComponent } from './labtest/labtest.component';
 import { LabtestListComponent } from './labtest/labtest-list.component';
 import { RechargeComponent } from './recharge/recharge.component';
 import { RechargeListComponent } from './recharge/recharge-list.component';
+import { FeedbackListComponent } from './feedback/feedback-list.component';
+import { FeedbackComponent } from './feedback/feedback.component';
 
 const routes: Routes = [
   {
@@ -222,6 +224,20 @@ const routes: Routes = [
     path: 'recharge/:id',
     component: RechargeComponent,
   },
+
+{
+    path: 'feedback',
+    component: FeedbackComponent,
+  },
+  {
+    path: 'feedbacklist',
+    component: FeedbackListComponent,
+  },
+  {
+    path: 'feedback/:id',
+    component: FeedbackComponent,
+  },
+
 ];
 
 @NgModule({

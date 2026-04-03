@@ -270,6 +270,22 @@
 
 
 
+             <li class="nav-item dropdown" style="padding-left: 5px"><a class="nav-link dropdown-toggle"
+                    [routerLink]="['/#']" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true"
+                    aria-expanded="false">
+                    <font style="color: white;">{{'Feedback' | translate}}</font>
+                </a>
+                <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+                    <a class="dropdown-item" [routerLink]="['/feedback']"><i class="fa fa-vial"></i> &nbsp;
+                        {{'Add Feedback'
+                        | translate}}</a> <a class="dropdown-item" [routerLink]="['/feedbacklist']"><i
+                            class="fa fa-list"></i> &nbsp;
+                        {{'Feedback List' | translate}}</a>
+                </div>
+            </li>
+
+
+
 
 
             <li class="nav-item dropdown" style="padding-left: 5px">

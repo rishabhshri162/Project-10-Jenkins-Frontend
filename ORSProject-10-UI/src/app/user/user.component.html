@@ -19,11 +19,13 @@
 
                     <!-- SUCCESS MESSAGE -->
                     <div *ngIf="!form.error && form.message" class="alert alert-success text-center">
+                         <button type="button" class="close" data-dismiss="alert">&times;</button>
                         {{form.message}}
                     </div>
 
                     <!-- ERROR MESSAGE -->
                     <div *ngIf="form.error && form.message" class="alert alert-danger text-center">
+                         <button type="button" class="close" data-dismiss="alert">&times;</button>
                         {{form.message}}
                     </div>
 
