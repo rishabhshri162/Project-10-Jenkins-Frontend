@@ -47,16 +47,6 @@ export class AuthService implements HttpInterceptor {
           });
         }
 
-        // 🔴 BACKEND DOWN / INTERNAL ERROR
-        if (error.status === 500) {
-          this.router.navigate([this.router.url], {
-            queryParams: {
-              errorMessage:
-                'Server is currently unavailable. Please try again later.',
-            },
-          });
-        }
-
         if (error.status === 403) {
           localStorage.clear();
           this.router.navigate(['/login'], {
