@@ -48,7 +48,7 @@ export class AuthService implements HttpInterceptor {
         }
 
         // 🔴 BACKEND DOWN / INTERNAL ERROR
-        if (error.status === 500) {
+        if (error.status === 0) {
           this.router.navigate([this.router.url], {
             queryParams: {
               errorMessage:
