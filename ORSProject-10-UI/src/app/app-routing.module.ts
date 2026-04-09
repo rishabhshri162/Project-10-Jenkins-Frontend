@@ -34,6 +34,12 @@ import { RechargeComponent } from './recharge/recharge.component';
 import { RechargeListComponent } from './recharge/recharge-list.component';
 import { FeedbackListComponent } from './feedback/feedback-list.component';
 import { FeedbackComponent } from './feedback/feedback.component';
+import { CommentComponent } from './comment/comment.component';
+import { CommentListComponent } from './comment/comment-list.component';
+import { TimezoneListComponent } from './timezone/timezone-list.component';
+import { TimezoneComponent } from './timezone/timezone.component';
+import { SmarthomedeviceListComponent } from './smarthomedevice/smarthomedevice-list.component';
+import { SmarthomedeviceComponent } from './smarthomedevice/smarthomedevice.component';
 
 const routes: Routes = [
   {
@@ -237,6 +243,46 @@ const routes: Routes = [
     path: 'feedback/:id',
     component: FeedbackComponent,
   },
+
+  {
+    path: 'comment',
+    component: CommentComponent,
+  },
+  {
+    path: 'commentlist',
+    component: CommentListComponent,
+  },
+  {
+    path: 'comment/:id',
+    component: CommentComponent,
+  },
+
+   {
+    path: 'timezone',
+    component: TimezoneComponent,
+  },
+  {
+    path: 'timezonelist',
+    component: TimezoneListComponent,
+  },
+  {
+    path: 'timezone/:id',
+    component: TimezoneComponent,
+  },
+
+ {
+    path: 'smarthomedevice',
+    component: SmarthomedeviceComponent,
+  },
+  {
+    path: 'smarthomedevicelist',
+    component: SmarthomedeviceListComponent,
+  },
+  {
+    path: 'smarthomedevice/:id',
+    component: SmarthomedeviceComponent,
+  },
+
 
 ];
 

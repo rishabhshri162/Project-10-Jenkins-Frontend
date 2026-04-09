@@ -21,5 +21,8 @@ export class EndpointServiceService {
   public Transport = this.SERVER_URL + '/Transport';
   public LabTest = this.SERVER_URL + '/LabTest';
   public Recharge = this.SERVER_URL + '/Recharge';
-   public Feedback = this.SERVER_URL + '/Feedback';
+  public Feedback = this.SERVER_URL + '/Feedback';
+  public Comment = this.SERVER_URL + '/Comment';
+  public Timezone = this.SERVER_URL + '/timezone';
+  public Smart = this.SERVER_URL + '/smart';
 }

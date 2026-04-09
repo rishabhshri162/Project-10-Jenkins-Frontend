@@ -2,8 +2,7 @@ import { Component } from '@angular/core';
 import { HttpServiceService } from '../http-service.service';
 import { ActivatedRoute, Router } from '@angular/router';
 
-@Component({
-  selector: 'app-login',
+@Component({  selector: 'app-login',
   templateUrl: './login.component.html',
 })
 export class LoginComponent {

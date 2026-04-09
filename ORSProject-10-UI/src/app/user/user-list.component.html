@@ -36,7 +36,7 @@
     </div>
 
     <!-- SEARCH SECTION -->
-    <div class="row mt-3">
+    <div *ngIf="form.list.length > 0" class="row mt-3">
 
         <div class="col-sm-2"></div>
 
@@ -71,7 +71,7 @@
     </div>
 
     <!-- TABLE -->
-    <div class="table-responsive mt-4">
+    <div *ngIf="form.list.length > 0" class="table-responsive mt-4">
 
         <table class="table table-bordered table-dark table-hover text-center">
 
@@ -137,7 +137,7 @@
     </div>
 
     <!-- ACTIONS -->
-    <div class="row mt-3 align-items-center">
+   <div *ngIf="form.list.length > 0" class="row mt-3 align-items-center">
 
         <div class="col-md-4">
             <button class="btn btn-warning btn-md" (click)="previous()" [disabled]="form.pageNo == 0">
@@ -161,6 +161,12 @@
             </button>
         </div>
 
+    </div>
+     <!-- NO DATA -->
+    <div *ngIf="form.list.length == 0" class="text-center mt-4">
+        <button (click)="reset()" class="btn btn-primary">
+            Back
+        </button>
     </div>
 
 </div>

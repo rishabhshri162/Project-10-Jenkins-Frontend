@@ -50,6 +50,12 @@ import { RechargeComponent } from './recharge/recharge.component';
 import { RechargeListComponent } from './recharge/recharge-list.component';
 import { FeedbackComponent } from './feedback/feedback.component';
 import { FeedbackListComponent } from './feedback/feedback-list.component';
+import { CommentComponent } from './comment/comment.component';
+import { CommentListComponent } from './comment/comment-list.component';
+import { TimezoneComponent } from './timezone/timezone.component';
+import { TimezoneListComponent } from './timezone/timezone-list.component';
+import { SmarthomedeviceComponent } from './smarthomedevice/smarthomedevice.component';
+import { SmarthomedeviceListComponent } from './smarthomedevice/smarthomedevice-list.component';
 
 export function HttpLoaderFactory(http: HttpClient) {
   return new TranslateHttpLoader(http, './assets/i18n/', '.json');
@@ -94,6 +100,12 @@ export function HttpLoaderFactory(http: HttpClient) {
     RechargeListComponent,
     FeedbackComponent,
     FeedbackListComponent,
+    CommentComponent,
+    CommentListComponent,
+    TimezoneComponent,
+    TimezoneListComponent,
+    SmarthomedeviceComponent,
+    SmarthomedeviceListComponent,
   ],
   imports: [
     BrowserModule,

@@ -8,16 +8,22 @@ import { Router } from '@angular/router';
 export class HttpServiceService {
   constructor(private httpClient: HttpClient, private router: Router,) {}
 
-  post(endpoint: any, bean: any, callback: any) {
+   post(endpoint: any, bean: any, callback: any) {
     return this.httpClient.post(endpoint, bean).subscribe((data) => {
       callback(data);
-    });
+    } ,(error) => {
+        this.handleError(error, callback);
+      }
+    );
   }
 
   get(endpoint: any, callback: any) {
     return this.httpClient.get(endpoint).subscribe((data) => {
       callback(data);
-    });
+    }, (error) => {
+        this.handleError(error, callback);
+      }
+    );
   }
 
 getReport(url: string, token: string) {
@@ -35,6 +41,17 @@ getReport(url: string, token: string) {
     window.open(fileURL); // opens PDF in new tab
   });
 }
+
+ private handleError(error: any, callback: any) {
+    if (error.status === 503) {
+      callback({
+        success: false,
+        result: {
+          message: error.error?.result?.message
+        }
+      })
+    }
+  }
 
 
 }
