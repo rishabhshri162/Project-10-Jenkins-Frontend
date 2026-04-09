@@ -21,8 +21,6 @@ export class AuthService implements HttpInterceptor {
     req: HttpRequest<any>,
     next: HttpHandler,
   ): Observable<HttpEvent<any>> {
-    console.log('in auth service intercept method....!!!');
-
     if (localStorage.getItem('fname') && localStorage.getItem('token')) {
       this.token = localStorage.getItem('token');
       req = req.clone({
@@ -33,9 +31,15 @@ export class AuthService implements HttpInterceptor {
         },
       });
     }
-    console.log(req.headers.get('Authorization'));
     return next.handle(req).pipe(
       catchError((error: HttpErrorResponse) => {
+        if (error.status === 503) {
+          const message = error.error?.result?.message;
+          this.router.navigate([this.router.url], {
+            queryParams: { errorMessage: message },
+          });
+        }
+
         if (error.status === 401) {
           localStorage.clear();
           this.router.navigate(['/login'], {
@@ -43,11 +47,21 @@ export class AuthService implements HttpInterceptor {
           });
         }
 
+        // 🔴 BACKEND DOWN / INTERNAL ERROR
+        if (error.status === 500) {
+          this.router.navigate([this.router.url], {
+            queryParams: {
+              errorMessage:
+                'Server is currently unavailable. Please try again later.',
+            },
+          });
+        }
+
         if (error.status === 403) {
           localStorage.clear();
           this.router.navigate(['/login'], {
             queryParams: {
-              errorMessage: 'Token is expired... plz login again..!!',
+              errorMessage: 'Your Token is expired... plz login again..!!',
             },
           });
         }
