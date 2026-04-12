@@ -6,52 +6,92 @@ import { Router } from '@angular/router';
   providedIn: 'root',
 })
 export class HttpServiceService {
-  constructor(private httpClient: HttpClient, private router: Router,) {}
+  constructor(
+    private httpClient: HttpClient,
+    private router: Router,
+  ) {}
 
-   post(endpoint: any, bean: any, callback: any) {
-    return this.httpClient.post(endpoint, bean).subscribe((data) => {
-      callback(data);
-    } ,(error) => {
+  post(endpoint: any, bean: any, callback?: any) {
+    return this.httpClient.post(endpoint, bean).subscribe(
+      (data) => {
+        if (callback) callback(data);
+      },
+      (error) => {
         this.handleError(error, callback);
       }
     );
   }
 
-  get(endpoint: any, callback: any) {
-    return this.httpClient.get(endpoint).subscribe((data) => {
-      callback(data);
-    }, (error) => {
+  get(endpoint: any, callback?: any) {
+    return this.httpClient.get(endpoint).subscribe(
+      (data) => {
+        if (callback) callback(data);
+      },
+      (error) => {
         this.handleError(error, callback);
       }
     );
   }
 
-getReport(url: string, token: string) {
-  this.httpClient.get(url, {
-    headers: {
-      Authorization: 'Bearer ' + token
-    },
-    responseType: 'blob' // important for PDF
-  })
-  .subscribe((res: any) => {
+  getReport(url: string, token: string) {
+    this.httpClient
+      .get(url, {
+        headers: {
+          Authorization: 'Bearer ' + token,
+        },
+        responseType: 'blob',
+      })
+      .subscribe((res: any) => {
+        const file = new Blob([res], { type: 'application/pdf' });
+        const fileURL = URL.createObjectURL(file);
+        window.open(fileURL);
+      }, (error) => {
+        this.handleError(error);
+      });
+  }
 
-    const file = new Blob([res], { type: 'application/pdf' });
-    const fileURL = URL.createObjectURL(file);
+  // 🔥 CENTRALIZED ERROR HANDLER
+  private handleError(error: any, callback?: any) {
 
-    window.open(fileURL); // opens PDF in new tab
-  });
-}
+    console.log("GLOBAL ERROR:", error);
 
- private handleError(error: any, callback: any) {
-    if (error.status === 503) {
+    let message = '';
+
+    // 🔴 Backend down
+    if (!error.status || error.status === 0) {
+      message = 'Backend server is down. Please try again later.';
+    }
+
+    // 🔴 DB down
+    else if (error.status === 503) {
+      message = error.error?.result?.message || 'Database server down';
+    }
+
+    // 🔴 Auth error
+    else if (error.status === 401 || error.status === 403) {
+      localStorage.clear();
+      this.router.navigate(['/login'], {
+        queryParams: { errorMessage: 'Session expired. Please login again.' }
+      });
+      return;
+    }
+
+    // 🔴 Other errors
+    else {
+      message = 'Something went wrong. Please try again.';
+    }
+
+    // 👉 GLOBAL REDIRECT WITH MESSAGE
+    this.router.navigate([this.router.url], {
+      queryParams: { errorMessage: message }
+    });
+
+    // 👉 OPTIONAL callback (backward compatibility)
+    if (callback) {
       callback({
         success: false,
-        result: {
-          message: error.error?.result?.message
-        }
-      })
+        result: { message }
+      });
     }
   }
-
-
 }
