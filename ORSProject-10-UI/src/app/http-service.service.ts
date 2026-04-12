@@ -65,23 +65,23 @@ export class HttpServiceService {
     message = error.error?.result?.message || 'Database server down!!';
   }
 
-  else if (error.status === 401) {
-    localStorage.clear();
-    this.router.navigate(['/login'], {
-      queryParams: { errorMessage: 'No session found' }
-    });
-    return;
-  }
+  // else if (error.status === 401) {
+  //   localStorage.clear();
+  //   this.router.navigate(['/login'], {
+  //     queryParams: { errorMessage: 'No session found' }
+  //   });
+  //   return;
+  // }
 
-  else if (error.status === 403) {
-    localStorage.clear();
-    this.router.navigate(['/login'], {
-      queryParams: {
-        errorMessage: 'Token expired. Please login again.'
-      },
-    });
-    return;
-  }
+  // else if (error.status === 403) {
+  //   localStorage.clear();
+  //   this.router.navigate(['/login'], {
+  //     queryParams: {
+  //       errorMessage: 'Your Token is expired. Please login again.'
+  //     },
+  //   });
+  //   return;
+  // }
 
   else if (error.status === 500) {
     message = 'Internal server error';
