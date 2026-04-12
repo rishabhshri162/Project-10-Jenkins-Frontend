@@ -53,55 +53,53 @@ export class HttpServiceService {
   // 🔥 CENTRALIZED ERROR HANDLER
   private handleError(error: any, callback?: any) {
 
-    console.log("GLOBAL ERROR:", error);
+  console.log("GLOBAL ERROR:", error);
 
-    let message = '';
+  let message = '';
 
-    // 🔴 Backend down
-    if (!error.status || error.status === 0) {
-      message = 'Backend server is down. Please try again later.';
-    }
-
-    // 🔴 DB down
-    else if (error.status === 503) {
-      message = error.error?.result?.message || 'Database server down';
-    }
-
-    // 🔴 Auth error
-    else if (error.status === 401) {
-      localStorage.clear();
-      this.router.navigate(['/login'], {
-        queryParams: { errorMessage: 'no session found' }
-      });
-      return;
-    }
-
-    if (error.status === 403) {
-          localStorage.clear();
-          this.router.navigate(['/login'], {
-            queryParams: {
-              errorMessage: 'Your Token is expired... plz login again..!!',
-            },
-          });
-           return;
-        }
-
-    // 🔴 Other errors
-    else {
-      message = 'Something went wrong. Please try again.';
-    }
-
-    // 👉 GLOBAL REDIRECT WITH MESSAGE
-    this.router.navigate([this.router.url], {
-      queryParams: { errorMessage: message }
-    });
-
-    // 👉 OPTIONAL callback (backward compatibility)
-    if (callback) {
-      callback({
-        success: false,
-        result: { message }
-      });
-    }
+  if (error.status === 0) {
+    message = 'Backend server is down';
   }
+
+  else if (error.status === 503) {
+    message = error.error?.result?.message || 'Database server down!!';
+  }
+
+  else if (error.status === 401) {
+    localStorage.clear();
+    this.router.navigate(['/login'], {
+      queryParams: { errorMessage: 'No session found' }
+    });
+    return;
+  }
+
+  else if (error.status === 403) {
+    localStorage.clear();
+    this.router.navigate(['/login'], {
+      queryParams: {
+        errorMessage: 'Token expired. Please login again.'
+      },
+    });
+    return;
+  }
+
+  else if (error.status === 500) {
+    message = 'Internal server error';
+  }
+
+  else {
+    message = 'Something went wrong';
+  }
+
+  this.router.navigate([this.router.url], {
+    queryParams: { errorMessage: message }
+  });
+
+  if (callback) {
+    callback({
+      success: false,
+      result: { message }
+    });
+  }
+}
 }
