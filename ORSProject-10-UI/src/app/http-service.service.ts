@@ -55,6 +55,10 @@ export class HttpServiceService {
 
   console.log("GLOBAL ERROR:", error);
 
+  if (error.status === 401 || error.status === 403) {
+  return; // 🔥 interceptor handle karega
+}
+
   let message = '';
 
   if (error.status === 0) {
