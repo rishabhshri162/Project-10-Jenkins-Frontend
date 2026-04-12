@@ -86,17 +86,10 @@ export class HttpServiceService {
            return;
         }
 
-    // 🔴 Other errors
-    else {
-      message = 'Something went wrong. Please try again.';
-    }
-
-    // 👉 GLOBAL REDIRECT WITH MESSAGE
     this.router.navigate([this.router.url], {
       queryParams: { errorMessage: message }
     });
 
-    // 👉 OPTIONAL callback (backward compatibility)
     if (callback) {
       callback({
         success: false,
