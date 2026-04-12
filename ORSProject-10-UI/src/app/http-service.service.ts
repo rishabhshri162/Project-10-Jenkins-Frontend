@@ -67,15 +67,6 @@ export class HttpServiceService {
       message = error.error?.result?.message || 'Database server down';
     }
 
-    // 🔴 Auth error
-    else if (error.status === 401 || error.status === 403) {
-      localStorage.clear();
-      this.router.navigate(['/login'], {
-        queryParams: { errorMessage: 'Session expired. Please login again.' }
-      });
-      return;
-    }
-
     // 🔴 Other errors
     else {
       message = 'Something went wrong. Please try again.';
