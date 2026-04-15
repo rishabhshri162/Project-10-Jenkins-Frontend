@@ -56,6 +56,16 @@ import { TimezoneComponent } from './timezone/timezone.component';
 import { TimezoneListComponent } from './timezone/timezone-list.component';
 import { SmarthomedeviceComponent } from './smarthomedevice/smarthomedevice.component';
 import { SmarthomedeviceListComponent } from './smarthomedevice/smarthomedevice-list.component';
+import { BloodbankComponent } from './bloodbank/bloodbank.component';
+import { BloodbankListComponent } from './bloodbank/bloodbank-list.component';
+import { PurchaseComponent } from './purchase/purchase.component';
+import { PurchaseListComponent } from './purchase/purchase-list.component';
+import { DeviceComponent } from './device/device.component';
+import { DeviceListComponent } from './device/device-list.component';
+import { StockComponent } from './stock/stock.component';
+import { StockListComponent } from './stock/stock-list.component';
+import { ArtifactComponent } from './artifact/artifact.component';
+import { ArtifactListComponent } from './artifact/artifact-list.component';
 
 export function HttpLoaderFactory(http: HttpClient) {
   return new TranslateHttpLoader(http, './assets/i18n/', '.json');
@@ -106,6 +116,16 @@ export function HttpLoaderFactory(http: HttpClient) {
     TimezoneListComponent,
     SmarthomedeviceComponent,
     SmarthomedeviceListComponent,
+    BloodbankComponent,
+    BloodbankListComponent,
+    PurchaseComponent,
+    PurchaseListComponent,
+    DeviceComponent,
+    DeviceListComponent,
+    StockComponent,
+    StockListComponent,
+    ArtifactComponent,
+    ArtifactListComponent,
   ],
   imports: [
     BrowserModule,

@@ -25,4 +25,10 @@ export class EndpointServiceService {
   public Comment = this.SERVER_URL + '/Comment';
   public Timezone = this.SERVER_URL + '/timezone';
   public Smart = this.SERVER_URL + '/smart';
+  public BloodBank = this.SERVER_URL + '/bloodbank';
+  public Purchase = this.SERVER_URL + '/purchase';
+  public Device = this.SERVER_URL + '/device';
+  public Stock = this.SERVER_URL + '/stock';
+  public Artifact = this.SERVER_URL + '/artifact';
+  
 }

@@ -40,6 +40,16 @@ import { TimezoneListComponent } from './timezone/timezone-list.component';
 import { TimezoneComponent } from './timezone/timezone.component';
 import { SmarthomedeviceListComponent } from './smarthomedevice/smarthomedevice-list.component';
 import { SmarthomedeviceComponent } from './smarthomedevice/smarthomedevice.component';
+import { BloodbankComponent } from './bloodbank/bloodbank.component';
+import { BloodbankListComponent } from './bloodbank/bloodbank-list.component';
+import { PurchaseComponent } from './purchase/purchase.component';
+import { PurchaseListComponent } from './purchase/purchase-list.component';
+import { DeviceListComponent } from './device/device-list.component';
+import { DeviceComponent } from './device/device.component';
+import { StockComponent } from './stock/stock.component';
+import { StockListComponent } from './stock/stock-list.component';
+import { ArtifactComponent } from './artifact/artifact.component';
+import { ArtifactListComponent } from './artifact/artifact-list.component';
 
 const routes: Routes = [
   {
@@ -231,7 +241,7 @@ const routes: Routes = [
     component: RechargeComponent,
   },
 
-{
+  {
     path: 'feedback',
     component: FeedbackComponent,
   },
@@ -257,7 +267,7 @@ const routes: Routes = [
     component: CommentComponent,
   },
 
-   {
+  {
     path: 'timezone',
     component: TimezoneComponent,
   },
@@ -270,7 +280,7 @@ const routes: Routes = [
     component: TimezoneComponent,
   },
 
- {
+  {
     path: 'smarthomedevice',
     component: SmarthomedeviceComponent,
   },
@@ -283,7 +293,69 @@ const routes: Routes = [
     component: SmarthomedeviceComponent,
   },
 
+  {
+    path: 'bloodbank',
+    component: BloodbankComponent,
+  },
+  {
+    path: 'bloodbanklist',
+    component: BloodbankListComponent,
+  },
+  {
+    path: 'bloodbank/:id',
+    component: BloodbankComponent,
+  },
 
+  {
+    path: 'purchase',
+    component: PurchaseComponent,
+  },
+  {
+    path: 'purchaselist',
+    component: PurchaseListComponent,
+  },
+  {
+    path: 'purchase/:id',
+    component: PurchaseComponent,
+  },
+
+  {
+    path: 'device',
+    component: DeviceComponent,
+  },
+  {
+    path: 'devicelist',
+    component: DeviceListComponent,
+  },
+  {
+    path: 'device/:id',
+    component: DeviceComponent,
+  },
+  {
+    path: 'stock',
+    component: StockComponent,
+  },
+  {
+    path: 'stocklist',
+    component: StockListComponent,
+  },
+  {
+    path: 'stock/:id',
+    component: StockComponent,
+  },
+
+  {
+    path: 'artifact',
+    component: ArtifactComponent,
+  },
+  {
+    path: 'artifactlist',
+    component: ArtifactListComponent,
+  },
+  {
+    path: 'artifact/:id',
+    component: ArtifactComponent,
+  },
 ];
 
 @NgModule({

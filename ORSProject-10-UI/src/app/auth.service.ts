@@ -7,7 +7,7 @@ import {
 } from '@angular/common/http';
 import { Injectable } from '@angular/core';
 import { Router } from '@angular/router';
-import { catchError, Observable, throwError } from 'rxjs';
+import { catchError, EMPTY, Observable, throwError } from 'rxjs';
 
 @Injectable({
   providedIn: 'root',
@@ -33,27 +33,11 @@ export class AuthService implements HttpInterceptor {
     }
     return next.handle(req).pipe(
       catchError((error: HttpErrorResponse) => {
-        if (error.status === 503) {
-          const message = error.error?.result?.message;
-          this.router.navigate([this.router.url], {
-            queryParams: { errorMessage: message },
-          });
-        }
-
+   
         if (error.status === 401) {
           localStorage.clear();
           this.router.navigate(['/login'], {
             queryParams: { errorMessage: error.error },
-          });
-        }
-
-        // 🔴 BACKEND DOWN / INTERNAL ERROR
-        if (error.status === 500) {
-          this.router.navigate([this.router.url], {
-            queryParams: {
-              errorMessage:
-                'Server is currently unavailable. Please try again later.',
-            },
           });
         }
 
@@ -64,6 +48,7 @@ export class AuthService implements HttpInterceptor {
               errorMessage: 'Your Token is expired... plz login again..!!',
             },
           });
+               return EMPTY; // 🔥 STOP here
         }
         return throwError(error);
       }),
