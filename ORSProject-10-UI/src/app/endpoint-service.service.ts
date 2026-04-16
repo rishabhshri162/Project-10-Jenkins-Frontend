@@ -30,5 +30,6 @@ export class EndpointServiceService {
   public Device = this.SERVER_URL + '/device';
   public Stock = this.SERVER_URL + '/stock';
   public Artifact = this.SERVER_URL + '/artifact';
+  public Build1 = this.SERVER_URL + '/build';
   
 }

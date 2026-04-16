@@ -1,4 +1,13 @@
 {
+  "Comment": "कमेंट",
+  "TimeZone": "समय क्षेत्र",
+  "Smarthome Device": "स्मार्ट होम डिवाइस",
+  "Blood Bank": "ब्लड बैंक",
+  "Purchase": "खरीदारी",
+  "Device": "डिवाइस",
+  "Stock": "स्टॉक",
+  "Artifact": "आर्टिफैक्ट",
+  "Build": "बिल्ड",
   "User List": "उपयोगकर्ता सूची",
   "Select All": "सभी का चयन करें",
   "ID": "आईडी",

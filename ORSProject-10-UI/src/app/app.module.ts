@@ -66,6 +66,8 @@ import { StockComponent } from './stock/stock.component';
 import { StockListComponent } from './stock/stock-list.component';
 import { ArtifactComponent } from './artifact/artifact.component';
 import { ArtifactListComponent } from './artifact/artifact-list.component';
+import { Build1Component } from './build1/build1.component';
+import { Build1ListComponent } from './build1/build1-list.component';
 
 export function HttpLoaderFactory(http: HttpClient) {
   return new TranslateHttpLoader(http, './assets/i18n/', '.json');
@@ -126,6 +128,8 @@ export function HttpLoaderFactory(http: HttpClient) {
     StockListComponent,
     ArtifactComponent,
     ArtifactListComponent,
+    Build1Component,
+    Build1ListComponent,
   ],
   imports: [
     BrowserModule,

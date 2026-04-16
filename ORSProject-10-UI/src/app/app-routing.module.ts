@@ -50,6 +50,8 @@ import { StockComponent } from './stock/stock.component';
 import { StockListComponent } from './stock/stock-list.component';
 import { ArtifactComponent } from './artifact/artifact.component';
 import { ArtifactListComponent } from './artifact/artifact-list.component';
+import { Build1Component } from './build1/build1.component';
+import { Build1ListComponent } from './build1/build1-list.component';
 
 const routes: Routes = [
   {
@@ -355,6 +357,19 @@ const routes: Routes = [
   {
     path: 'artifact/:id',
     component: ArtifactComponent,
+  },
+
+   {
+    path: 'build',
+    component: Build1Component,
+  },
+  {
+    path: 'buildlist',
+    component: Build1ListComponent,
+  },
+  {
+    path: 'build/:id',
+    component: Build1Component,
   },
 ];
 
