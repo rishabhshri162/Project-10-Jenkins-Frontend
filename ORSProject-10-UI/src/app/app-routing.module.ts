@@ -52,6 +52,12 @@ import { ArtifactComponent } from './artifact/artifact.component';
 import { ArtifactListComponent } from './artifact/artifact-list.component';
 import { Build1Component } from './build1/build1.component';
 import { Build1ListComponent } from './build1/build1-list.component';
+import { InvoiceitemComponent } from './invoiceitem/invoiceitem.component';
+import { InvoiceitemListComponent } from './invoiceitem/invoiceitem-list.component';
+import { PurgeListComponent } from './purge/purge-list.component';
+import { PurgeComponent } from './purge/purge.component';
+import { DatamaskingComponent } from './datamasking/datamasking.component';
+import { DatamaskingListComponent } from './datamasking/datamasking-list.component';
 
 const routes: Routes = [
   {
@@ -359,7 +365,7 @@ const routes: Routes = [
     component: ArtifactComponent,
   },
 
-   {
+  {
     path: 'build',
     component: Build1Component,
   },
@@ -370,6 +376,45 @@ const routes: Routes = [
   {
     path: 'build/:id',
     component: Build1Component,
+  },
+
+  {
+    path: 'invoiceitem',
+    component: InvoiceitemComponent,
+  },
+  {
+    path: 'invoiceitemlist',
+    component: InvoiceitemListComponent,
+  },
+  {
+    path: 'invoiceitem/:id',
+    component: InvoiceitemComponent,
+  },
+
+  {
+    path: 'purge',
+    component: PurgeComponent,
+  },
+  {
+    path: 'purgelist',
+    component: PurgeListComponent,
+  },
+  {
+    path: 'purge/:id',
+    component: PurgeComponent,
+  },
+
+  {
+    path: 'datamasking',
+    component: DatamaskingComponent,
+  },
+  {
+    path: 'datamaskinglist',
+    component: DatamaskingListComponent,
+  },
+  {
+    path: 'datamasking/:id',
+    component: DatamaskingComponent,
   },
 ];
 

@@ -68,6 +68,12 @@ import { ArtifactComponent } from './artifact/artifact.component';
 import { ArtifactListComponent } from './artifact/artifact-list.component';
 import { Build1Component } from './build1/build1.component';
 import { Build1ListComponent } from './build1/build1-list.component';
+import { InvoiceitemComponent } from './invoiceitem/invoiceitem.component';
+import { InvoiceitemListComponent } from './invoiceitem/invoiceitem-list.component';
+import { PurgeComponent } from './purge/purge.component';
+import { PurgeListComponent } from './purge/purge-list.component';
+import { DatamaskingComponent } from './datamasking/datamasking.component';
+import { DatamaskingListComponent } from './datamasking/datamasking-list.component';
 
 export function HttpLoaderFactory(http: HttpClient) {
   return new TranslateHttpLoader(http, './assets/i18n/', '.json');
@@ -130,6 +136,12 @@ export function HttpLoaderFactory(http: HttpClient) {
     ArtifactListComponent,
     Build1Component,
     Build1ListComponent,
+    InvoiceitemComponent,
+    InvoiceitemListComponent,
+    PurgeComponent,
+    PurgeListComponent,
+    DatamaskingComponent,
+    DatamaskingListComponent,
   ],
   imports: [
     BrowserModule,

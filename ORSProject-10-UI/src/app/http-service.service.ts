@@ -12,8 +12,7 @@ export class HttpServiceService {
   ) {}
 
   post(endpoint: any, bean: any, callback?: any) {
-    return this.httpClient.post(endpoint, bean).subscribe(
-      (data) => {
+    return this.httpClient.post(endpoint, bean).subscribe((data) => {
         if (callback) callback(data);
       },
       (error) => {
@@ -23,8 +22,7 @@ export class HttpServiceService {
   }
 
   get(endpoint: any, callback?: any) {
-    return this.httpClient.get(endpoint).subscribe(
-      (data) => {
+    return this.httpClient.get(endpoint).subscribe((data) => {
         if (callback) callback(data);
       },
       (error) => {

@@ -31,5 +31,8 @@ export class EndpointServiceService {
   public Stock = this.SERVER_URL + '/stock';
   public Artifact = this.SERVER_URL + '/artifact';
   public Build1 = this.SERVER_URL + '/build';
+  public Invoice = this.SERVER_URL + '/invoice';
+  public Purge = this.SERVER_URL + '/purge';
+  public DATAMASKING = this.SERVER_URL + '/datamasking';
   
 }

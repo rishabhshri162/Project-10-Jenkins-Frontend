@@ -9,10 +9,7 @@ import { ActivatedRoute } from '@angular/router';
 })
 export class CommentListComponent extends BaseListCtl{
 
-  constructor(
-      public locator: ServiceLocatorService,
-      route: ActivatedRoute,
-    ) {
+  constructor(public locator: ServiceLocatorService, route: ActivatedRoute,) {
       super(locator.endpoints.Comment, locator, route);
     }
 
