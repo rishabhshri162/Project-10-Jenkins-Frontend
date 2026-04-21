@@ -58,9 +58,6 @@ export class NavbarComponent {
     return localStorage.getItem('role') === 'Admin';
   }
 
-  // isFaculty(): boolean {
-  //   return localStorage.getItem('role') === 'Faculty';
-  // }
 
   isStudent(): boolean {
     return localStorage.getItem('role') === 'Student';

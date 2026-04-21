@@ -58,6 +58,8 @@ import { PurgeListComponent } from './purge/purge-list.component';
 import { PurgeComponent } from './purge/purge.component';
 import { DatamaskingComponent } from './datamasking/datamasking.component';
 import { DatamaskingListComponent } from './datamasking/datamasking-list.component';
+import { ComplaintticketListComponent } from './complaintticket/complaintticket-list.component';
+import { ComplaintticketComponent } from './complaintticket/complaintticket.component';
 
 const routes: Routes = [
   {
@@ -415,6 +417,19 @@ const routes: Routes = [
   {
     path: 'datamasking/:id',
     component: DatamaskingComponent,
+  },
+
+  {
+    path: 'complaintticket',
+    component: ComplaintticketComponent,
+  },
+  {
+    path: 'complaintticketlist',
+    component: ComplaintticketListComponent,
+  },
+  {
+    path: 'complaintticket/:id',
+    component: ComplaintticketComponent,
   },
 ];
 

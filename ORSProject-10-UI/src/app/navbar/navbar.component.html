@@ -88,9 +88,9 @@
         <div class="col-sm-1"></div>
         <ul class="nav navbar-nav pl-2 ">
 
-            <li class="nav-item dropdown" style="padding-left: 5px;"><a class="nav-link dropdown-toggle"
-                    [routerLink]="['/#']" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true"
-                    aria-expanded="false">
+            <li *ngIf="isAdmin()" class="nav-item dropdown" style="padding-left: 5px;"><a
+                    class="nav-link dropdown-toggle" [routerLink]="['/#']" id="navbarDropdown" role="button"
+                    data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
                     <font style="color: white;">{{'User' | translate}}</font>
                 </a>
                 <div class="dropdown-menu" aria-labelledby="navbarDropdown">
@@ -101,9 +101,9 @@
                 </div>
             </li>
 
-            <li class="nav-item dropdown" style="padding-left: 5px;"><a class="nav-link dropdown-toggle"
-                    [routerLink]="['/#']" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true"
-                    aria-expanded="false">
+            <li *ngIf="isAdmin()" class="nav-item dropdown" style="padding-left: 5px;"><a
+                    class="nav-link dropdown-toggle" [routerLink]="['/#']" id="navbarDropdown" role="button"
+                    data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
                     <font style="color: white;">{{'Role' | translate}}</font>
                 </a>
                 <div class="dropdown-menu" aria-labelledby="navbarDropdown">
@@ -114,9 +114,9 @@
                 </div>
             </li>
 
-            <li class="nav-item dropdown" style="padding-left: 5px"><a class="nav-link dropdown-toggle"
-                    [routerLink]="['/#']" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true"
-                    aria-expanded="false">
+            <li *ngIf="isAdmin()" class="nav-item dropdown" style="padding-left: 5px"><a
+                    class="nav-link dropdown-toggle" [routerLink]="['/#']" id="navbarDropdown" role="button"
+                    data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
                     <font style="color: white;">{{'Course' | translate}}
                     </font>
                 </a>
@@ -128,9 +128,9 @@
                 </div>
             </li>
 
-            <li class="nav-item dropdown" style="padding-left: 5px"><a class="nav-link dropdown-toggle"
-                    [routerLink]="['/#']" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true"
-                    aria-expanded="false">
+            <li *ngIf="isAdmin()" class="nav-item dropdown" style="padding-left: 5px"><a
+                    class="nav-link dropdown-toggle" [routerLink]="['/#']" id="navbarDropdown" role="button"
+                    data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
                     <font style="color: white;">{{'College' | translate}}</font>
                 </a>
                 <div class="dropdown-menu" aria-labelledby="navbarDropdown">
@@ -147,6 +147,7 @@
                     <font style="color: white;">{{'Marksheet' | translate}}</font>
                 </a>
                 <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+
                     <a class="dropdown-item" [routerLink]="['/marksheet']"><i class="fa fa-file"></i> &nbsp;
                         {{'AddMarksheet' |
                         translate}}</a> <a class="dropdown-item" [routerLink]="['/marksheetlist']"><i
@@ -159,9 +160,9 @@
                         translate}}</a>
                 </div>
             </li>
-            <li class="nav-item dropdown" style="padding-left: 5px"><a class="nav-link dropdown-toggle"
-                    [routerLink]="['/#']" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true"
-                    aria-expanded="false">
+            <li *ngIf="isAdmin()" class="nav-item dropdown" style="padding-left: 5px"><a
+                    class="nav-link dropdown-toggle" [routerLink]="['/#']" id="navbarDropdown" role="button"
+                    data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
                     <font style="color: white;">{{'Student' | translate}}</font>
                 </a>
                 <div class="dropdown-menu" aria-labelledby="navbarDropdown">
@@ -171,9 +172,9 @@
                             class="fa fa-users"></i> &nbsp; {{'StudentList' | translate}}</a>
                 </div>
             </li>
-            <li class="nav-item dropdown" style="padding-left: 5px"><a class="nav-link dropdown-toggle"
-                    [routerLink]="['/#']" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true"
-                    aria-expanded="false">
+            <li *ngIf="isAdmin()" class="nav-item dropdown" style="padding-left: 5px"><a
+                    class="nav-link dropdown-toggle" [routerLink]="['/#']" id="navbarDropdown" role="button"
+                    data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
                     <font style="color: white;">{{'Faculty' | translate}}
                     </font>
                 </a>
@@ -185,9 +186,9 @@
                 </div>
             </li>
 
-            <li class="nav-item dropdown" style="padding-left: 5px"><a class="nav-link dropdown-toggle"
-                    [routerLink]="['/#']" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true"
-                    aria-expanded="false">
+            <li *ngIf="isAdmin()" class="nav-item dropdown" style="padding-left: 5px"><a
+                    class="nav-link dropdown-toggle" [routerLink]="['/#']" id="navbarDropdown" role="button"
+                    data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
                     <font style="color: white;">{{'TimeTable' | translate}}</font>
                 </a>
                 <div class="dropdown-menu" aria-labelledby="navbarDropdown">
@@ -201,23 +202,9 @@
 
 
 
-            <li class="nav-item dropdown" style="padding-left: 5px"><a class="nav-link dropdown-toggle"
-                    [routerLink]="['/#']" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true"
-                    aria-expanded="false">
-                    <font style="color: white;">{{'Transport' | translate}}</font>
-                </a>
-                <div class="dropdown-menu" aria-labelledby="navbarDropdown">
-                    <a class="dropdown-item" [routerLink]="['/transport']"><i class="fa fa-bus"></i> &nbsp;
-                        {{'Add Transport'
-                        | translate}}</a> <a class="dropdown-item" [routerLink]="['/transportlist']"><i
-                            class="fa fa-list"></i> &nbsp;
-                        {{'Transport List' | translate}}</a>
-                </div>
-            </li>
-            
-            <li class="nav-item dropdown" style="padding-left: 5px"><a class="nav-link dropdown-toggle"
-                    [routerLink]="['/#']" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true"
-                    aria-expanded="false">
+            <li *ngIf="isAdmin()" class="nav-item dropdown" style="padding-left: 5px"><a
+                    class="nav-link dropdown-toggle" [routerLink]="['/#']" id="navbarDropdown" role="button"
+                    data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
                     <font style="color: white;">{{'Subject' | translate}}</font>
                 </a>
                 <div class="dropdown-menu" aria-labelledby="navbarDropdown">
@@ -230,9 +217,26 @@
             </li>
 
 
-            <li class="nav-item dropdown" style="padding-left: 5px"><a class="nav-link dropdown-toggle"
-                    [routerLink]="['/#']" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true"
-                    aria-expanded="false">
+
+
+            <li *ngIf="isAdmin()" class="nav-item dropdown" style="padding-left: 5px"><a
+                    class="nav-link dropdown-toggle" [routerLink]="['/#']" id="navbarDropdown" role="button"
+                    data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                    <font style="color: white;">{{'Transport' | translate}}</font>
+                </a>
+                <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+                    <a class="dropdown-item" [routerLink]="['/transport']"><i class="fa fa-bus"></i> &nbsp;
+                        {{'Add Transport'
+                        | translate}}</a> <a class="dropdown-item" [routerLink]="['/transportlist']"><i
+                            class="fa fa-list"></i> &nbsp;
+                        {{'Transport List' | translate}}</a>
+                </div>
+            </li>
+
+
+            <li *ngIf="isAdmin()" class="nav-item dropdown" style="padding-left: 5px"><a
+                    class="nav-link dropdown-toggle" [routerLink]="['/#']" id="navbarDropdown" role="button"
+                    data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
                     <font style="color: white;">{{'LabTest' | translate}}</font>
                 </a>
                 <div class="dropdown-menu" aria-labelledby="navbarDropdown">
@@ -246,9 +250,9 @@
 
 
 
-            <li class="nav-item dropdown" style="padding-left: 5px"><a class="nav-link dropdown-toggle"
-                    [routerLink]="['/#']" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true"
-                    aria-expanded="false">
+            <li *ngIf="isAdmin()" class="nav-item dropdown" style="padding-left: 5px"><a
+                    class="nav-link dropdown-toggle" [routerLink]="['/#']" id="navbarDropdown" role="button"
+                    data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
                     <font style="color: white;">{{'Recharge' | translate}}</font>
                 </a>
                 <div class="dropdown-menu" aria-labelledby="navbarDropdown">
@@ -259,9 +263,9 @@
                         {{'Recharge List' | translate}}</a>
                 </div>
             </li>
-             <li class="nav-item dropdown" style="padding-left: 5px"><a class="nav-link dropdown-toggle"
-                    [routerLink]="['/#']" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true"
-                    aria-expanded="false">
+            <li *ngIf="isAdmin()" class="nav-item dropdown" style="padding-left: 5px"><a
+                    class="nav-link dropdown-toggle" [routerLink]="['/#']" id="navbarDropdown" role="button"
+                    data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
                     <font style="color: white;">{{'Feedback' | translate}}</font>
                 </a>
                 <div class="dropdown-menu" aria-labelledby="navbarDropdown">
@@ -274,9 +278,9 @@
             </li>
 
 
- <li class="nav-item dropdown" style="padding-left: 5px"><a class="nav-link dropdown-toggle"
-                    [routerLink]="['/#']" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true"
-                    aria-expanded="false">
+            <li *ngIf="isAdmin()" class="nav-item dropdown" style="padding-left: 5px"><a
+                    class="nav-link dropdown-toggle" [routerLink]="['/#']" id="navbarDropdown" role="button"
+                    data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
                     <font style="color: white;">{{'Comment' | translate}}</font>
                 </a>
                 <div class="dropdown-menu" aria-labelledby="navbarDropdown">
@@ -288,9 +292,9 @@
                 </div>
             </li>
 
-             <li class="nav-item dropdown" style="padding-left: 5px"><a class="nav-link dropdown-toggle"
-                    [routerLink]="['/#']" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true"
-                    aria-expanded="false">
+            <li *ngIf="isAdmin()" class="nav-item dropdown" style="padding-left: 5px"><a
+                    class="nav-link dropdown-toggle" [routerLink]="['/#']" id="navbarDropdown" role="button"
+                    data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
                     <font style="color: white;">{{'TimeZone' | translate}}</font>
                 </a>
                 <div class="dropdown-menu" aria-labelledby="navbarDropdown">
@@ -306,9 +310,9 @@
 
 
 
-              <li class="nav-item dropdown" style="padding-left: 5px"><a class="nav-link dropdown-toggle"
-                    [routerLink]="['/#']" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true"
-                    aria-expanded="false">
+            <li *ngIf="isAdmin()" class="nav-item dropdown" style="padding-left: 5px"><a
+                    class="nav-link dropdown-toggle" [routerLink]="['/#']" id="navbarDropdown" role="button"
+                    data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
                     <font style="color: white;">{{'Smarthome Device' | translate}}</font>
                 </a>
                 <div class="dropdown-menu" aria-labelledby="navbarDropdown">
@@ -321,9 +325,9 @@
             </li>
 
 
-              <li class="nav-item dropdown" style="padding-left: 5px"><a class="nav-link dropdown-toggle"
-                    [routerLink]="['/#']" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true"
-                    aria-expanded="false">
+            <li *ngIf="isAdmin()" class="nav-item dropdown" style="padding-left: 5px"><a
+                    class="nav-link dropdown-toggle" [routerLink]="['/#']" id="navbarDropdown" role="button"
+                    data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
                     <font style="color: white;">{{'Blood Bank' | translate}}</font>
                 </a>
                 <div class="dropdown-menu" aria-labelledby="navbarDropdown">
@@ -336,9 +340,9 @@
             </li>
 
 
-              <li class="nav-item dropdown" style="padding-left: 5px"><a class="nav-link dropdown-toggle"
-                    [routerLink]="['/#']" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true"
-                    aria-expanded="false">
+            <li *ngIf="isAdmin()" class="nav-item dropdown" style="padding-left: 5px"><a
+                    class="nav-link dropdown-toggle" [routerLink]="['/#']" id="navbarDropdown" role="button"
+                    data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
                     <font style="color: white;">{{'Purchase' | translate}}</font>
                 </a>
                 <div class="dropdown-menu" aria-labelledby="navbarDropdown">
@@ -351,10 +355,10 @@
             </li>
 
 
-            
-              <li class="nav-item dropdown" style="padding-left: 5px"><a class="nav-link dropdown-toggle"
-                    [routerLink]="['/#']" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true"
-                    aria-expanded="false">
+
+            <li *ngIf="isAdmin()" class="nav-item dropdown" style="padding-left: 5px"><a
+                    class="nav-link dropdown-toggle" [routerLink]="['/#']" id="navbarDropdown" role="button"
+                    data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
                     <font style="color: white;">{{'Device' | translate}}</font>
                 </a>
                 <div class="dropdown-menu" aria-labelledby="navbarDropdown">
@@ -369,10 +373,10 @@
 
 
 
-             
-              <li class="nav-item dropdown" style="padding-left: 5px"><a class="nav-link dropdown-toggle"
-                    [routerLink]="['/#']" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true"
-                    aria-expanded="false">
+
+            <li *ngIf="isAdmin()" class="nav-item dropdown" style="padding-left: 5px"><a
+                    class="nav-link dropdown-toggle" [routerLink]="['/#']" id="navbarDropdown" role="button"
+                    data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
                     <font style="color: white;">{{'Stock' | translate}}</font>
                 </a>
                 <div class="dropdown-menu" aria-labelledby="navbarDropdown">
@@ -384,10 +388,10 @@
                 </div>
             </li>
 
-              
-              <li class="nav-item dropdown" style="padding-left: 5px"><a class="nav-link dropdown-toggle"
-                    [routerLink]="['/#']" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true"
-                    aria-expanded="false">
+
+            <li *ngIf="isAdmin()" class="nav-item dropdown" style="padding-left: 5px"><a
+                    class="nav-link dropdown-toggle" [routerLink]="['/#']" id="navbarDropdown" role="button"
+                    data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
                     <font style="color: white;">{{'Artifact' | translate}}</font>
                 </a>
                 <div class="dropdown-menu" aria-labelledby="navbarDropdown">
@@ -401,10 +405,10 @@
 
 
 
-             
-              <li class="nav-item dropdown" style="padding-left: 5px"><a class="nav-link dropdown-toggle"
-                    [routerLink]="['/#']" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true"
-                    aria-expanded="false">
+
+            <li *ngIf="isAdmin()" class="nav-item dropdown" style="padding-left: 5px"><a
+                    class="nav-link dropdown-toggle" [routerLink]="['/#']" id="navbarDropdown" role="button"
+                    data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
                     <font style="color: white;">{{'Build' | translate}}</font>
                 </a>
                 <div class="dropdown-menu" aria-labelledby="navbarDropdown">
@@ -418,10 +422,10 @@
 
 
 
-             
-              <li class="nav-item dropdown" style="padding-left: 5px"><a class="nav-link dropdown-toggle"
-                    [routerLink]="['/#']" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true"
-                    aria-expanded="false">
+
+            <li *ngIf="isAdmin()" class="nav-item dropdown" style="padding-left: 5px"><a
+                    class="nav-link dropdown-toggle" [routerLink]="['/#']" id="navbarDropdown" role="button"
+                    data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
                     <font style="color: white;">{{'Invoice' | translate}}</font>
                 </a>
                 <div class="dropdown-menu" aria-labelledby="navbarDropdown">
@@ -436,10 +440,10 @@
 
 
 
-               
-              <li class="nav-item dropdown" style="padding-left: 5px"><a class="nav-link dropdown-toggle"
-                    [routerLink]="['/#']" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true"
-                    aria-expanded="false">
+
+            <li *ngIf="isAdmin()" class="nav-item dropdown" style="padding-left: 5px"><a
+                    class="nav-link dropdown-toggle" [routerLink]="['/#']" id="navbarDropdown" role="button"
+                    data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
                     <font style="color: white;">{{'Purge' | translate}}</font>
                 </a>
                 <div class="dropdown-menu" aria-labelledby="navbarDropdown">
@@ -454,9 +458,9 @@
 
 
 
-              <li class="nav-item dropdown" style="padding-left: 5px"><a class="nav-link dropdown-toggle"
-                    [routerLink]="['/#']" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true"
-                    aria-expanded="false">
+            <li *ngIf="isAdmin()" class="nav-item dropdown" style="padding-left: 5px"><a
+                    class="nav-link dropdown-toggle" [routerLink]="['/#']" id="navbarDropdown" role="button"
+                    data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
                     <font style="color: white;">{{'Data Masking' | translate}}</font>
                 </a>
                 <div class="dropdown-menu" aria-labelledby="navbarDropdown">
@@ -465,6 +469,24 @@
                         | translate}}</a> <a class="dropdown-item" [routerLink]="['/datamaskinglist']"><i
                             class="fa fa-list"></i> &nbsp;
                         {{'Data Masking List' | translate}}</a>
+                </div>
+            </li>
+
+
+
+
+
+             <li *ngIf="isAdmin()" class="nav-item dropdown" style="padding-left: 5px"><a
+                    class="nav-link dropdown-toggle" [routerLink]="['/#']" id="navbarDropdown" role="button"
+                    data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                    <font style="color: white;">{{'Complaint Tickets' | translate}}</font>
+                </a>
+                <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+                    <a class="dropdown-item" [routerLink]="['/complaintticket']"><i class="fa fa-vial"></i> &nbsp;
+                        {{'Add Complaint Ticket'
+                        | translate}}</a> <a class="dropdown-item" [routerLink]="['/complaintticketlist']"><i
+                            class="fa fa-list"></i> &nbsp;
+                        {{'Complaint Ticket List' | translate}}</a>
                 </div>
             </li>
 

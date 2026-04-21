@@ -74,6 +74,8 @@ import { PurgeComponent } from './purge/purge.component';
 import { PurgeListComponent } from './purge/purge-list.component';
 import { DatamaskingComponent } from './datamasking/datamasking.component';
 import { DatamaskingListComponent } from './datamasking/datamasking-list.component';
+import { ComplaintticketComponent } from './complaintticket/complaintticket.component';
+import { ComplaintticketListComponent } from './complaintticket/complaintticket-list.component';
 
 export function HttpLoaderFactory(http: HttpClient) {
   return new TranslateHttpLoader(http, './assets/i18n/', '.json');
@@ -142,6 +144,8 @@ export function HttpLoaderFactory(http: HttpClient) {
     PurgeListComponent,
     DatamaskingComponent,
     DatamaskingListComponent,
+    ComplaintticketComponent,
+    ComplaintticketListComponent,
   ],
   imports: [
     BrowserModule,
