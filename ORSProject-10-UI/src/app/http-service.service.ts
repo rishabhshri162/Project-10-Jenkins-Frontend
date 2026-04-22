@@ -12,7 +12,8 @@ export class HttpServiceService {
   ) {}
 
   post(endpoint: any, bean: any, callback?: any) {
-    return this.httpClient.post(endpoint, bean).subscribe((data) => {
+    return this.httpClient.post(endpoint, bean).subscribe(
+(data) => {
         if (callback) callback(data);
       },
       (error) => {
@@ -69,10 +70,6 @@ export class HttpServiceService {
   else if (error.status === 500) {
     message = 'Internal server error';
   }
-
-  // else {
-  //   message = 'Something went wrong';
-  // }
 
   this.router.navigate([this.router.url], {
     queryParams: { errorMessage: message }

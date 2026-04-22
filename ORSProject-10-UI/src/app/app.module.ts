@@ -76,6 +76,8 @@ import { DatamaskingComponent } from './datamasking/datamasking.component';
 import { DatamaskingListComponent } from './datamasking/datamasking-list.component';
 import { ComplaintticketComponent } from './complaintticket/complaintticket.component';
 import { ComplaintticketListComponent } from './complaintticket/complaintticket-list.component';
+import { DietplanComponent } from './dietplan/dietplan.component';
+import { DietplanListComponent } from './dietplan/dietplan-list.component';
 
 export function HttpLoaderFactory(http: HttpClient) {
   return new TranslateHttpLoader(http, './assets/i18n/', '.json');
@@ -146,6 +148,8 @@ export function HttpLoaderFactory(http: HttpClient) {
     DatamaskingListComponent,
     ComplaintticketComponent,
     ComplaintticketListComponent,
+    DietplanComponent,
+    DietplanListComponent,
   ],
   imports: [
     BrowserModule,

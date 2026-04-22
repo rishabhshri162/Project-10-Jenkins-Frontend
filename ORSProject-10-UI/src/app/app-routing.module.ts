@@ -60,6 +60,8 @@ import { DatamaskingComponent } from './datamasking/datamasking.component';
 import { DatamaskingListComponent } from './datamasking/datamasking-list.component';
 import { ComplaintticketListComponent } from './complaintticket/complaintticket-list.component';
 import { ComplaintticketComponent } from './complaintticket/complaintticket.component';
+import { DietplanListComponent } from './dietplan/dietplan-list.component';
+import { DietplanComponent } from './dietplan/dietplan.component';
 
 const routes: Routes = [
   {
@@ -430,6 +432,19 @@ const routes: Routes = [
   {
     path: 'complaintticket/:id',
     component: ComplaintticketComponent,
+  },
+
+  {
+    path: 'dietplan',
+    component: DietplanComponent,
+  },
+  {
+    path: 'dietplanlist',
+    component: DietplanListComponent,
+  },
+  {
+    path: 'dietplan/:id',
+    component: DietplanComponent,
   },
 ];
 

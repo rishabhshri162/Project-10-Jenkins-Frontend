@@ -35,5 +35,6 @@ export class EndpointServiceService {
   public Purge = this.SERVER_URL + '/purge';
   public DATAMASKING = this.SERVER_URL + '/datamasking';
   public COMPLAINTTICKET = this.SERVER_URL + '/complaintticket';
+  public DIETPLAN = this.SERVER_URL + '/dietplan';
   
 }
