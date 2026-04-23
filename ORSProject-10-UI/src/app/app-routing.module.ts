@@ -62,6 +62,8 @@ import { ComplaintticketListComponent } from './complaintticket/complaintticket-
 import { ComplaintticketComponent } from './complaintticket/complaintticket.component';
 import { DietplanListComponent } from './dietplan/dietplan-list.component';
 import { DietplanComponent } from './dietplan/dietplan.component';
+import { SlaListComponent } from './sla/sla-list.component';
+import { SlaComponent } from './sla/sla.component';
 
 const routes: Routes = [
   {
@@ -445,6 +447,19 @@ const routes: Routes = [
   {
     path: 'dietplan/:id',
     component: DietplanComponent,
+  },
+
+  {
+    path: 'sla',
+    component: SlaComponent,
+  },
+  {
+    path: 'slalist',
+    component: SlaListComponent,
+  },
+  {
+    path: 'sla/:id',
+    component: SlaComponent,
   },
 ];
 

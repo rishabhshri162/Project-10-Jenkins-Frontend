@@ -39,6 +39,8 @@ export class AuthService implements HttpInterceptor {
           this.router.navigate(['/login'], {
             queryParams: { errorMessage: error.error },
           });
+
+           return EMPTY;
         }
 
         if (error.status === 403) {
@@ -48,7 +50,7 @@ export class AuthService implements HttpInterceptor {
               errorMessage: 'Your Token is expired... plz login again..!!',
             },
           });
-               return EMPTY; // 🔥 STOP here
+               return EMPTY; 
         }
         return throwError(error);
       }),

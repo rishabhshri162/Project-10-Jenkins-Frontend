@@ -78,6 +78,8 @@ import { ComplaintticketComponent } from './complaintticket/complaintticket.comp
 import { ComplaintticketListComponent } from './complaintticket/complaintticket-list.component';
 import { DietplanComponent } from './dietplan/dietplan.component';
 import { DietplanListComponent } from './dietplan/dietplan-list.component';
+import { SlaComponent } from './sla/sla.component';
+import { SlaListComponent } from './sla/sla-list.component';
 
 export function HttpLoaderFactory(http: HttpClient) {
   return new TranslateHttpLoader(http, './assets/i18n/', '.json');
@@ -150,6 +152,8 @@ export function HttpLoaderFactory(http: HttpClient) {
     ComplaintticketListComponent,
     DietplanComponent,
     DietplanListComponent,
+    SlaComponent,
+    SlaListComponent,
   ],
   imports: [
     BrowserModule,
