@@ -64,6 +64,8 @@ import { DietplanListComponent } from './dietplan/dietplan-list.component';
 import { DietplanComponent } from './dietplan/dietplan.component';
 import { SlaListComponent } from './sla/sla-list.component';
 import { SlaComponent } from './sla/sla.component';
+import { CustomerListComponent } from './customer/customer-list.component';
+import { CustomerComponent } from './customer/customer.component';
 
 const routes: Routes = [
   {
@@ -461,6 +463,22 @@ const routes: Routes = [
     path: 'sla/:id',
     component: SlaComponent,
   },
+
+
+ {
+    path: 'customer',
+    component: CustomerComponent,
+  },
+  {
+    path: 'customerlist',
+    component: CustomerListComponent,
+  },
+  {
+    path: 'customer/:id',
+    component: CustomerComponent,
+  },
+
+
 ];
 
 @NgModule({
