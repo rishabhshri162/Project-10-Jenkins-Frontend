@@ -465,20 +465,6 @@ const routes: Routes = [
   },
 
 
- {
-    path: 'customer',
-    component: CustomerComponent,
-  },
-  {
-    path: 'customerlist',
-    component: CustomerListComponent,
-  },
-  {
-    path: 'customer/:id',
-    component: CustomerComponent,
-  },
-
-
 ];
 
 @NgModule({
