@@ -37,6 +37,6 @@ export class EndpointServiceService {
   public COMPLAINTTICKET = this.SERVER_URL + '/complaintticket';
   public DIETPLAN = this.SERVER_URL + '/dietplan';
   public SLA = this.SERVER_URL + '/sla';
-  public CUSTOMER = this.SERVER_URL + '/customer';
+  
   
 }
