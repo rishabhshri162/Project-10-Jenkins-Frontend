@@ -80,8 +80,6 @@ import { DietplanComponent } from './dietplan/dietplan.component';
 import { DietplanListComponent } from './dietplan/dietplan-list.component';
 import { SlaComponent } from './sla/sla.component';
 import { SlaListComponent } from './sla/sla-list.component';
-import { CustomerComponent } from './customer/customer.component';
-import { CustomerListComponent } from './customer/customer-list.component';
 
 export function HttpLoaderFactory(http: HttpClient) {
   return new TranslateHttpLoader(http, './assets/i18n/', '.json');
@@ -156,8 +154,6 @@ export function HttpLoaderFactory(http: HttpClient) {
     DietplanListComponent,
     SlaComponent,
     SlaListComponent,
-    CustomerComponent,
-    CustomerListComponent,
   ],
   imports: [
     BrowserModule,
