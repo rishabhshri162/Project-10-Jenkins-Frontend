@@ -51,12 +51,10 @@ export class BaseCtl implements OnInit {
     });
   }
 
-
-databaseDown: string | null = null
-
+  databaseDown: string | null = null;
 
   ngOnInit(): void {
-    this.databaseDown = localStorage.getItem("DatabaseDown");
+    this.databaseDown = localStorage.getItem('DatabaseDown');
     this.preload();
     if (this.form.data.id && this.form.data.id > 0) {
       this.display();
@@ -100,10 +98,7 @@ databaseDown: string | null = null
   submit(callback?: (id: any) => void) {
     var _self = this;
 
-    this.serviceLocator.httpService.post(
-      this.api.save,
-      this.form.data,
-      function (res: any) {
+    this.serviceLocator.httpService.post(this.api.save, this.form.data,function (res: any) {
         // reset
         _self.form.message = '';
         _self.form.inputerror = {};
