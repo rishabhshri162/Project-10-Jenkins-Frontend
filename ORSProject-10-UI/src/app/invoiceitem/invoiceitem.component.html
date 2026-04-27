@@ -38,7 +38,9 @@
                                     <i class="fa fa-barcode"></i>
                                 </span>
                             </div>
-                            <input type="text" class="form-control" [(ngModel)]="form.data.itemCode" name="itemCode"
+                            <input type="text" class="form-control"
+                                [(ngModel)]="form.data.itemCode"
+                                name="itemCode"
                                 placeholder="Enter Item Code">
                         </div>
                         <div>
@@ -53,8 +55,10 @@
                                     <i class="fa fa-box"></i>
                                 </span>
                             </div>
-                            <input type="text" class="form-control" [(ngModel)]="form.data.productName"
-                                name="productName" placeholder="Enter Product Name">
+                            <input type="text" class="form-control"
+                                [(ngModel)]="form.data.productName"
+                                name="productName"
+                                placeholder="Enter Product Name">
                         </div>
                         <div>
                             <span class="text-danger">{{form.inputerror.productName}}</span>
@@ -68,7 +72,9 @@
                                     <i class="fa fa-sort-numeric-up"></i>
                                 </span>
                             </div>
-                            <input type="number" class="form-control" [(ngModel)]="form.data.quantity" name="quantity"
+                            <input type="number" class="form-control"
+                                [(ngModel)]="form.data.quantity"
+                                name="quantity"
                                 placeholder="Enter Quantity">
                         </div>
                         <div>
@@ -76,22 +82,22 @@
                         </div>
 
                         <!-- STATUS -->
-                        <label><b>{{'STATUS' | translate }}*</b></label>
+                        <label><b>Status*</b></label>
                         <div class="input-group mb-2">
                             <div class="input-group-prepend">
                                 <span class="input-group-text">
-                                    <i class="fa fa-venus-mars"></i>
+                                    <i class="fa fa-info-circle"></i>
                                 </span>
                             </div>
-                            <select class="form-control" [(ngModel)]="form.data.status" name="status">
-                                <option value="undefined">Select</option>
-                                <option value="Active">Active</option>
-                                <option value="Inactive">Inactive</option>
-                            </select>
+                            <input type="text" class="form-control"
+                                [(ngModel)]="form.data.status"
+                                name="status"
+                                placeholder="Enter Status">
                         </div>
                         <div>
                             <span class="text-danger">{{form.inputerror.status}}</span>
                         </div>
+
                         <!-- BUTTONS -->
                         <div class="text-center mt-3">
                             <button type="button" class="btn btn-success me-2" (click)="submit()">

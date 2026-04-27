@@ -17,7 +17,10 @@ export class AuthService implements HttpInterceptor {
 
   constructor(private router: Router) {}
 
-  intercept(req: HttpRequest<any>,next: HttpHandler,): Observable<HttpEvent<any>> {
+  intercept(
+    req: HttpRequest<any>,
+    next: HttpHandler,
+  ): Observable<HttpEvent<any>> {
     if (localStorage.getItem('fname') && localStorage.getItem('token')) {
       this.token = localStorage.getItem('token');
       req = req.clone({
@@ -30,13 +33,14 @@ export class AuthService implements HttpInterceptor {
     }
     return next.handle(req).pipe(
       catchError((error: HttpErrorResponse) => {
+   
         if (error.status === 401) {
           localStorage.clear();
           this.router.navigate(['/login'], {
             queryParams: { errorMessage: error.error },
           });
 
-          return EMPTY;
+           return EMPTY;
         }
 
         if (error.status === 403) {
@@ -46,7 +50,7 @@ export class AuthService implements HttpInterceptor {
               errorMessage: 'Your Token is expired... plz login again..!!',
             },
           });
-          return EMPTY;
+               return EMPTY; 
         }
         return throwError(error);
       }),
