@@ -1,4 +1,23 @@
 {
+  "Meeting": "बैठक",
+  "Add Meeting": "बैठक जोड़ें",  
+  "Meeting List": "बैठक सूची",
+  "Update": "अपडेट करें",
+  "List": "सूची",
+  "Customer" : "ग्राहक",
+  "Previous": "पिछला",
+  "Next": "अगला",
+  "New": "नया",
+  "Delete": "हटाएं",
+  "Back": "वापस",  
+  "Add Customer": "ग्राहक जोड़ें",
+  "Update Customer": "ग्राहक अपडेट करें",
+  "Customer ID": "ग्राहक आईडी",
+  "Customer Name": "ग्राहक का नाम", 
+  "Location": "स्थान",
+  "Contact Number": "संपर्क नंबर",
+  "Importance": "महत्व",
+  "Customer List": "ग्राहक सूची",
   "Invoice": "चालान",
   "Purge": "पर्ज",
   "Data Masking": "डेटा मास्किंग",
@@ -175,6 +194,7 @@
       "List": "सूची",
       "SignIn": "साइन इन",
       "SignUp": "साइन अप"
+      
     }
   }
 }
